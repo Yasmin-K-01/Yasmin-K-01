@@ -24,8 +24,8 @@ I build modern web applications that solve real-world problems. I'm currently de
 
 | Project | Description | Tech |
 | --- | --- | --- |
-| [**Game Hub**](https://game-hub-yas.vercel.app/) · [Code](https://github.com/Yasmin-K-01/REPO-NAME) | A React-based game discovery hub for browsing games. *(Edit: add what users can do, such as search, filter by genre or platform, or view details.)* | React, JavaScript, Vercel |
-| [**Smart Task Manager (EliteSchedule)**](https://smart-task-manager-rnxh.onrender.com/) · [Code](https://github.com/Yasmin-K-01/REPO-NAME) | A multi-task hourly workspace where students log daily activities by category and priority and track progress toward an 8-hour daily goal. Admins can assign or broadcast tasks to students. It includes weekly analytics, a calendar view, light and dark themes, and PDF report export. | Full-stack, Render |
+| [**Game Hub**](https://game-hub-yas.vercel.app/)  | A React-based game discovery hub for browsing games. *(Edit: add what users can do, such as search, filter by genre or platform, or view details.)* | React, JavaScript, Vercel |
+| [**Smart Task Manager (EliteSchedule)**](https://smart-task-manager-rnxh.onrender.com/)  | A multi-task hourly workspace where students log daily activities by category and priority and track progress toward an 8-hour daily goal. Admins can assign or broadcast tasks to students. It includes weekly analytics, a calendar view, light and dark themes, and PDF report export. | Full-stack, Render |
 
 ---
 
